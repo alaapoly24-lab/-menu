@@ -1,0 +1,720 @@
+ 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+ 
+<body>
+<main>
+
+  <!--to create the main banner-->
+  <section class="banner" id="mainbanner">
+  <div class="bannertext">
+    <h1> Otto</h1><span>Menu</span>
+  </div>
+</section>
+<!--to create menu navigation-->
+  <section id="nav">
+ <ul>
+ <li><a href="#pizza">Red Pizza</a></li>
+<li><a href="#wpizza">White Pizza</a></li>
+<li><a href="#pasta">Pasta</a></li>
+<li><a href="#gelato">Gelato</a></li>
+ </ul>
+  </section>
+
+   <!--to style red pizza section-->
+     <section class="banner" id="pizza">
+  <div class="bannertext">
+    <h1> Red Pizza</h1>
+  </div>
+</section>
+<br>
+<section class="products">
+<div class="items">
+<img src="images/pizza 1.png" alt="Quattro Formaggi" >
+<div class="info">
+<h2>Quattro Formaggi</h2>
+<p>Roast cherry tomato, mozzarella fior di latte, provolone cheese, parmesan, smoked scamorza cheese, pistachio.</p>
+<br>
+<span class="price">BD 6.000</span>
+</div>
+<br>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pizza 2.png" alt="Vegetariana" >
+<div class="info">
+<h2>Vegetariana</h2>
+<p>Tomato, stracciatella cheese, courgettes, aubergines, onions, grilled peppers and toasted almonds.</p>
+<br>
+<br>
+<span class="price">BD 6.000</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pizza 3.png" alt="Pollo Griglia" >
+<div class="info">
+<h2>Pollo Griglia</h2>
+<p>Tomato, Mozzarella Fior Di Latte, Grilled Chicken Breast, Basil Pesto Rocket, Parmesan. </p>
+<br>
+<br>
+<br>
+<span class="price">BD 6.100</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+
+ <section class="products">
+<div class="items">
+<img src="images/pizza4.png" alt="Margherita" >
+<div class="info">
+<h2>Margherita</h2>
+<p>Tomato, mozzarella fior di latte, basil.</p>
+<br>
+<br>
+<br>
+<br>
+<span class="price">BD 5.400</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ 
+ <section class="products">
+<div class="items">
+<img src="images/pizza5.png" alt="Diavola" >
+<div class="info">
+<h2>Diavola</h2>
+<p>Tomato, mozzarella fior di latte, beef salami, caramelised onions, fresh chilli, basil, chives.</p>
+<br>
+<br>
+<span class="price">BD 6.400</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+  <section class="products">
+<div class="items">
+<img src="images/pizza6.png" alt="Pizza Buffula" >
+<div class="info">
+<h2>Pizza Buffula</h2>
+<p>Fresh buffalo mozzarella, parmesan , tomato, basil paste, fresh basil.</p>
+<br>
+<br>
+<span class="price">BD 5.650</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pizza7.png" alt="Funghi" >
+<div class="info">
+<h2>Funghi</h2>
+<p>Tomato, Mozzarella Fior Di Latte, Parmesan, Roasted Wild Mushrooms, Thyme.</p>
+<br>
+<br>
+
+<span class="price">BD 4.900</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <!--to style white  pizza section-->
+     <section class="banner" id="wpizza">
+  <div class="bannertext">
+    <h1> White Pizza</h1>
+  </div>
+</section>
+
+  <section class="products">
+<div class="items">
+<img src="images/wpizza1.png" alt="Pesto-Salami" >
+<div class="info">
+<h2>Pesto-Salami</h2>
+<p>Beef salami, basil pesto, spinach, mozzarella fior di latte, green chili and caramelized onions</p>
+<br>
+<br>
+<span class="price">BD 6.450</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+  <section class="products">
+<div class="items">
+<img src="images/wpizza2.png" alt="Pizza Alfredo" >
+<div class="info">
+<h2>Pizza Alfredo</h2>
+<p>White pizza with beef salami, onion and funghi</p>
+<br>
+<br>
+<br>
+<span class="price">BD 7.900</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/wpizza3.png" alt="Tartufo" >
+<div class="info">
+<h2>Tartufo</h2>
+<p>Buffalo mozzarella, black truffle, porcini mushrooms, rocket, parmesan shavings, truffle oil.</p>
+<br>
+<br>
+
+<span class="price">BD 7.900</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+ <!--to style pasta section-->
+    <section class="banner" id="pasta">
+  <div class="bannertext">
+    <h1> Pasta</h1>
+  </div>
+</section>
+
+<section class="products">
+<div class="items">
+<img src="images/pasta1.png" alt="Cavatelli Cacio And Pepe pasta" >
+<div class="info">
+<h2>Cavatelli Cacio And Pepe</h2>
+<p>Handmade cavatelli shell shaped pasta originating from Southern Italy served with creamy black pepper and cheese sauce</p>
+<br>
+<span class="price">BD 5.500</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta2.png" alt="Orecchiette" >
+<div class="info">
+<h2>Orecchiette</h2>
+<p>Spinach, green chilli, asparagus, mascarpone cheese, basil pesto and toasted pinbe nuts</p>
+<br>
+<br>
+<span class="price">BD 5.550</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta3.png" alt="Linguine Al Limone" >
+<div class="info">
+<h2>Linguine Al Limone</h2>
+<p>Linguine pasta with a lemon butter sauce. </p>
+<br>
+<br>
+<br>
+<span class="price">BD 5.300</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta4.png" alt="Spaghetti Carbonara" >
+<div class="info">
+<h2>Spaghetti Carbonara</h2>
+<p>In a creamy beef bacon, pepper and parmesan cheese sauce.</p>
+<br>
+<br>
+<br>
+<span class="price">BD 7.200</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ 
+ <section class="products">
+<div class="items">
+<img src="images/pasta5.png" alt="Spaghetti Pomodorini" >
+<div class="info">
+<h2>Spaghetti Pomodorini</h2>
+<p>A light sauce of cherry tomatoes, fresh chili, garlic and parsley.</p>
+<br>
+<br>
+<br>
+<span class="price">BD 4.950</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+  <section class="products">
+<div class="items">
+<img src="images/pasta6.png" alt="Penne Arrabiata" >
+<div class="info">
+<h2>Penne Arrabiata</h2>
+<p>With tomato & chilli, topped with fresh sliced red chilli and basil.</p>
+<br>
+<br>
+<br>
+<span class="price">BD 4.400</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta7.png" alt="Pasta Alfredo" >
+<div class="info">
+<h2>Pasta Alfredo</h2>
+<p>The traditional recipe from Rome with butter and parmesan.</p>
+<br>
+<br>
+<br>
+<span class="price">BD 4.900</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta8.png" alt="Tagliatelle Bolognese" >
+<div class="info">
+<h2>Tagliatelle Bolognese</h2>
+<p>Long pasta with our slow cooked beef ragu.</p>
+<br>
+<br>
+<br>
+<span class="price">BD 5.850</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta9.png" alt="Pasta Mamma Rosa" >
+<div class="info">
+<h2>Pasta Mamma Rosa</h2>
+<p>Tortiglioni pasta tubes in a roasted cherry tomato and mascarpone cheese sauce.
+</p>
+
+<br>
+<br>
+<span class="price">BD 5.400</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+  <section class="products">
+<div class="items">
+<img src="images/pasta10.png" alt="Lasagne" >
+<div class="info">
+<h2>Lasagne</h2>
+<p>Layers of pasta with slow cooked beef ragu, bechamel and tomato.</p>
+<br>
+<br>
+<br>
+<span class="price">BD 5.600</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta11.png" alt="Linguine Prawns" >
+<div class="info">
+<h2>Linguine Prawns</h2>
+<p>Garlic Sauteed Prawns In A Spicy Light Cherry Timato Sauce.</p>
+<br>
+<br>
+<br>
+<span class="price">BD 6.800</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items">
+<img src="images/pasta12.png" alt="Ravioli Ricotta-Spinach And Burrata" >
+<div class="info">
+<h2>Ravioli Ricotta-Spinach And Burrata</h2>
+<p>Handmade Ricotta & Spinach Ravioli with cherry tomato sauce, burrata, and rocket.</p>
+
+<br>
+<span class="price">BD 6.900</span>
+</div>
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+ <br>
+ <br>
+ <br>
+
+
+ <!--to style gelato section-->
+     <section class="banner" id="gelato">
+  <div class="bannertext">
+    <h1> Gelato</h1>
+  </div>
+</section>
+
+<section class="products">
+<div class="items gelato">
+<img src="images/Chocolate.png" alt="Chocolate gelato" >
+<div class="info">
+<h2>Coccolato (Chocolate)</h2>
+<p>Valrhona milk chocolate</p>
+<div class="sizes">
+<button class="size" onclick="selectSize(this, 'BD 2.600')">Small</button>
+<button class="size" onclick="selectSize(this, 'BD 3.500')">Medium</button>
+<button class="size" onclick="selectSize(this, 'BD 4.600')">Large</button>
+</div>
+<br>
+<br>
+<span class="price">BD 2.600 - 4.600</span>
+</div>
+
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items gelato">
+<img src="images/AmarenaCherry.png" alt="Amarena Cherry gelato" >
+<div class="info">
+<h2>Amarena Cherry</h2>
+<p>Gelato with black sour cherries</p>
+<div class="sizes">
+<button class="size" onclick="selectSize(this, 'BD 2.600')">Small</button>
+<button class="size" onclick="selectSize(this, 'BD 3.500')">Medium</button>
+<button class="size" onclick="selectSize(this, 'BD 4.600')">Large</button>
+</div>
+<br>
+<br>
+<span class="price">BD 2.600 - 4.600</span>
+</div>
+
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ <section class="products">
+<div class="items gelato">
+<img src="images/Vanilla .png" alt="Vanilla gelato" >
+<div class="info">
+<div class="info">
+<h2>Vaniglia (Vanilla)</h2>
+<p>Fragrant Tahitian vanilla beans</p>
+<div class="sizes">
+<button class="size" onclick="selectSize(this, 'BD 2.600')">Small</button>
+<button class="size" onclick="selectSize(this, 'BD 3.500')">Medium</button>
+<button class="size" onclick="selectSize(this, 'BD 4.600')">Large</button>
+</div>
+<br>
+<br>
+<span class="price">BD 2.600 - 4.600</span>
+</div>
+
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+
+ <section class="products">
+<div class="items gelato">
+<img src="images/Caffe.png" alt="Caffe gelato" >
+<div class="info">
+<div class="info">
+<h2>Caffe</h2>
+<p>Creamy Valrhona white chocolate</p>
+<div class="sizes">
+<button class="size" onclick="selectSize(this, 'BD 2.600')">Small</button>
+<button class="size" onclick="selectSize(this, 'BD 3.500')">Medium</button>
+<button class="size" onclick="selectSize(this, 'BD 4.600')">Large</button>
+</div>
+<br>
+<br>
+<span class="price">BD 2.600 - 4.600</span>
+</div>
+
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+ 
+ <section class="products">
+<div class="items gelato">
+<img src="images/Pistachio.png" alt="Pistachio gelato" >
+<div class="info">
+<div class="info">
+<h2>Pistacchio (Pistachio)</h2>
+<p>100% Italian pistachio from Sicily</p>
+<div class="sizes">
+<button class="size" onclick="selectSize(this, 'BD 2.600')">Small</button>
+<button class="size" onclick="selectSize(this, 'BD 3.500')">Medium</button>
+<button class="size" onclick="selectSize(this, 'BD 4.600')">Large</button>
+</div>
+<br>
+<br>
+<span class="price">BD 2.600 - 4.600</span>
+</div>
+
+<div class="counter">
+  <button onclick="change(this, -1)">-</button>
+  <span class="num">1</span>
+  <button onclick="change(this, 1)">+</button>
+</div>
+<br>
+<div class="cart">
+  <button class="add" onclick="addToCart(this)">Add To Cart</button>
+</div>
+</div>
+ </section>
+
+  
+</main>
+<div id="cartAdd"></div>
+<div class="loading"></div>
+<div class="addedtMsg"  >Successfully added to cart ✅ 
+    <br>Your order has been received, Thank you
+</div>
+    <script src="script.js"></script>
+ </body>
+ </html>

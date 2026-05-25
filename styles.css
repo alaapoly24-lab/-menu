@@ -1,0 +1,525 @@
+/*to add website fonts*/
+
+@font-face {
+    font-family: "Playfair_Display";
+    src: url('fonts/PlayfairDisplay-VariableFont_wght.ttf');}
+
+ @font-face {
+    font-family:"Montserrat";
+    src: url('fonts/Montserrat-VariableFont_wght.ttf');
+ }   
+
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+  width: 100%;
+  margin: 0;
+  padding: 0%;
+
+}
+/*main style*/
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #F9F5F0;
+}
+/*to main banner*/
+#mainbanner {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-image: url('images/pattren.png');
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+#mainbanner::before {
+  content: '';
+  position: absolute;
+  width: 235px;
+  height: 235px;
+  background: url('images/margherita.png') no-repeat center/contain;
+  left: 40%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+#mainbanner h1{
+font-size: 200px;
+color: #66563a;
+}
+#mainbanner span{
+position: absolute;
+top: 60%;
+left: 55%;
+color: #2D2926;
+font-family:"Playfair_Display" ;
+font-size: 100px;
+font-style: italic;
+}
+
+/*to style navigation menu*/
+#nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background-color: #F2E8D5;
+  width: 100%;
+  padding: 10px;
+  z-index: 9999;
+  margin-bottom: -50px;
+}
+
+#nav ul {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  list-style: none;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+#nav li {
+  text-align: center;
+}
+
+#nav a {
+  text-decoration: none;
+  font-size: 18px;
+  font-family: "Montserrat";
+   background-color: #fff;
+    color: #66563a;
+  transition: 0.3s ease-in-out;
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 30px;
+}
+
+#nav a:hover {
+   background-color: #66563a;
+  color: #F2E8D5;
+}
+/* to style products banners*/
+.banner {
+  width: 100%;
+  padding: 20px 10px;
+  position: relative;
+  scroll-margin-top: 60px;
+ 
+}
+.banner h1 {
+  text-align: center;
+  color: #fff;
+  font-family:"Playfair_Display" ;
+ 
+}
+
+#pasta{
+background: linear-gradient(135deg, #66563a, #D4E09B), url('images/pasta.png'), url('images/waveypasta.png');
+background-size: cover, 120px, 120px;
+background-position: center, right, left;
+background-repeat: no-repeat, no-repeat, no-repeat;
+background-blend-mode: overlay;
+margin-bottom: 5px;
+margin-top: 50px;
+}
+#pizza, #wpizza{
+background: linear-gradient(135deg, #66563a, #D4E09B), url('images/tomato.png'), url('images/tomato-reflact.png');
+background-size: cover, 300px, 300px;
+background-position: center, right,  left;
+background-repeat: no-repeat, no-repeat, no-repeat;
+background-blend-mode: soft-light;
+margin-bottom: 5px;
+margin-top: 50px;
+}
+
+#gelato {
+  background: linear-gradient(135deg, #66563a, #D4E09B), url('images/gelato.png');
+  background-size: cover, 450px;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  background-blend-mode: soft-light;
+  margin-bottom: 5px;
+margin-top: 50px;
+}
+.bannertext {
+  font-size: 32px;
+  margin-bottom: 5px;
+    font-family:"Playfair_Display" ;
+}
+/*to style products cards*/
+.items{
+width: 313px;
+height: 550px;
+margin: 10px;
+border-radius: 10px;
+background-color: #F2E8D5;
+word-wrap: break-word;
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+}
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 2px;
+    transition: 0.5s ease;
+    
+}
+.products:hover{
+    transform: translateY(-10px);
+    
+}
+.items img{
+    width: 290px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+
+.gelato img{
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  margin: auto;
+  margin-bottom: 30px;
+  -webkit-box-reflect: below 20px linear-gradient(transparent 10%, rgba(0,0,0,0.3));
+}
+
+.gelato{
+width: 350px;
+height: 550px;
+margin: 10px;
+margin-left: 20px;
+isolation: isolate;
+}
+/*to style products informations*/
+.info h2{
+    position: relative;
+    color: #2D2926;
+    font-size: 21px;
+    bottom: 35px;
+    left: 15px;
+    margin-bottom: 15px;
+    font-family:"Playfair_Display" ;
+}
+.info p{
+    position: relative;
+    color: #66563a;
+    font-weight: 40px;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: -10px;
+    bottom: 35px;
+    left: 15px;
+    word-wrap: break-word;
+    word-break: break-word;       
+    overflow-wrap: break-word;    
+    white-space: normal;          
+    max-width: 90%;   
+    font-family: "Montserrat";
+}
+.sizes {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.size {
+padding: 8px 16px;
+width: auto;
+height: auto;
+font-size: 14px;
+border-radius: 30px;
+background: #fff;
+color: #66563a;
+display: flex;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+border: none;
+margin: 0px;
+letter-spacing: 2px;
+transition: 0.2s linear;
+position: relative;
+z-index: 10;
+}
+
+.size:active{
+background-color: #66563a;
+color: #F2E8D5;
+}
+.price{
+    font-size: 20px;
+    position: relative;
+    color: #2D2926;
+    font-weight: 40px;
+    font-size: 18px;
+    margin-top: 20px;
+    bottom: 35px;
+    left: 15px;
+    font-family: "Montserrat";
+    
+}
+/*to style the counter*/
+.counter{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    font-family: "Montserrat";
+}
+.counter button{
+    width: 30px;
+    height: 30px;
+    border-radius: 30px;
+    background-color: #fff;
+    color: #66563a;
+    font-size: 21px;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s linear;
+
+}
+.counter button:hover{
+    background-color: #66563a;
+    color: #F2E8D5;
+    transition: 0.2s linear;
+}
+.counter span{
+    font-size: 18px;
+    font-weight: 100px;
+    text-align: center;
+    color: #2D2926;
+    font-family: "Montserrat";
+}
+
+/*to style add to cart items*/
+.cart{
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    margin-top: 14px;
+    
+}
+
+button:hover{
+    background-color: #66563a;
+    color: #F2E8D5;
+    transition: 0.5s ease-in-out;
+}
+
+
+.add{
+  width: 200px;
+  height: 35px;
+  border-radius: 30px;
+  background: #fff;
+  color: #66563a;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  margin: 0px;
+  letter-spacing: 2px;
+  transition: 0.5s linear;
+  
+}
+/*to style the message that shows when add to cart button clicked*/
+.addedtMsg {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #66563a;
+  color: #fff;
+  padding: 20px 40px;
+  border-radius: 15px;
+  font-size: 22px;
+  pointer-events: none;
+  text-align: center;
+  opacity: 0;
+  z-index: 99999;
+  transition: opacity 0.75s ease-in-out;  
+  font-family: "Montserrat";
+}
+.loading {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 65px;                   
+  height: 65px;               
+  border: 6px solid #f3f3f3;        
+  border-top: 6px solid #66563a;    
+  border-radius: 50%;
+  animation: spin 2s linear infinite;  
+  display: none;
+  z-index: 99999;
+  box-sizing: border-box;
+  
+}
+
+@keyframes spin {
+  0% { 
+    transform: translate(-50%, -50%) rotate(0deg); 
+  }
+  100% { 
+    transform: translate(-50%, -50%) rotate(360deg); 
+  }
+}
+
+
+/*to create responsive layout for menu page*/
+/*to create responsive layout for tablet*/
+@media(max-width:1024px){
+
+#mainbanner {
+  background-size: 500px;
+}
+
+#mainbanner::before {
+  width: 150px;
+  height: 150px;
+  left: 41%;
+}
+#mainbanner h1{
+font-size: 150px;
+}
+#mainbanner span{
+top: 61%;
+left: 55%;
+font-size: 70px;
+
+}
+#nav a {
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.gelato{
+width: 400px;
+height: 550px;
+
+}
+
+}
+/*to create responsive layout for mobile*/
+@media(max-width:768px){
+
+#mainbanner {
+  background-size: 500px;
+}
+
+#mainbanner::before {
+  width: 150px;
+  height: 150px;
+  left: 40% !important;
+}
+#mainbanner h1{
+font-size: 150px;
+}
+#mainbanner span{
+top: 61%;
+left: 55%;
+font-size: 70px;
+
+}
+#nav a {
+  text-decoration: none;
+  font-size: 14px;
+}
+
+
+#pizza, #wpizza{
+background: linear-gradient(135deg, #66563a, #D4E09B), url('images/tomato.png');
+background-size: cover, 200px;
+background-position: center, right;
+background-repeat: no-repeat, no-repeat;
+
+}
+#pasta{
+background: linear-gradient(135deg, #66563a, #D4E09B), url('images/pasta.png');
+background-size: cover, 120px;
+background-position: center, right;
+background-repeat: no-repeat, no-repeat;
+
+}
+#gelato {
+  background-size: cover, 250px;
+  background-position: center, right;
+}
+.bannertext h1{
+  font-size: 40px;
+  margin-bottom: 5px;
+  text-align: left;
+  margin-left: 25px;
+}
+.items{
+width: 330px;
+}
+.items img{
+    width: 310px;
+}
+.gelato img{
+  width: 220px;
+  height: 200px;
+}
+.gelato {
+width: 330px !important;
+margin-left: 8px;
+}
+.addedtMsg {
+  width: 350px;
+
+}
+
+/*to create responsive layout for samller mobile*/
+
+}
+@media(max-width:480px){
+#mainbanner::before {
+  width: 135px;
+  height: 135px;
+  left: 32% !important;
+}
+#mainbanner h1{
+font-size: 135px;
+}
+#mainbanner span{
+top: 58%;
+left: 53%;
+font-size: 65px;
+
+}
+#nav a {
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+}
+#nav ul {
+  gap: 18px;
+  
+}
+}
